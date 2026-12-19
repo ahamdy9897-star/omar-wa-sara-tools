@@ -1,0 +1,5 @@
+piper-tts
+faster-whisper
+auto-editor
+scenedetect[opencv]
+numpy
